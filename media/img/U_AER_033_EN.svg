@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" viewBox="0 0 860 514" role="img" aria-labelledby="title desc">
+<title id="title">Evidence for two flood mapping concepts</title>
+<desc id="desc">A matrix compares timely maps, minimum coverage, false markings and reproducibility. Concept B meets the first two requirements. Reproduction remains open.</desc>
+<rect width="860" height="514" fill="#fff"/>
+<g font-family="Source Sans 3, Arial, sans-serif">
+<text x="42" y="48" font-size="30" fill="#20272e" text-anchor="start" font-weight="600">Evidence for two flood mapping concepts</text>
+<text x="42" y="77" font-size="19" fill="#46525a" text-anchor="start">Synthetic comparison using the same five alert scenarios</text>
+<line x1="42" y1="93" x2="818" y2="93" stroke="#d5dade" stroke-width="1"/>
+<text x="42" y="132" font-size="19" fill="#20272e" text-anchor="start" font-weight="600">Metric</text>
+<text x="335" y="132" font-size="19" fill="#20272e" text-anchor="start" font-weight="600">Target</text>
+<text x="615" y="132" font-size="19" fill="#20272e" text-anchor="end" font-weight="600">Concept A</text>
+<text x="786" y="132" font-size="19" fill="#20272e" text-anchor="end" font-weight="600">Concept B</text>
+<line x1="42" y1="146" x2="818" y2="146" stroke="#69747c" stroke-width="1.5"/>
+<text x="42" y="180" font-size="19" fill="#20272e" text-anchor="start">Maps on time</text>
+<text x="335" y="180" font-size="19" fill="#20272e" text-anchor="start">≥ 4/5 in 12 h</text>
+<text x="615" y="180" font-size="22" fill="#245a3d" text-anchor="end" font-weight="600">5/5</text>
+<text x="615" y="203" font-size="18" fill="#245a3d" text-anchor="end">meets target</text>
+<text x="786" y="180" font-size="22" fill="#245a3d" text-anchor="end" font-weight="600">4/5</text>
+<text x="786" y="203" font-size="18" fill="#245a3d" text-anchor="end">meets target</text>
+<line x1="42" y1="214" x2="818" y2="214" stroke="#d5dade" stroke-width="1"/>
+<text x="42" y="271" font-size="18" fill="#46525a" text-anchor="start">on-time maps · minimum</text>
+<text x="42" y="248" font-size="19" fill="#20272e" text-anchor="start">Reference area captured</text>
+<text x="335" y="248" font-size="19" fill="#20272e" text-anchor="start">≥ 80 %</text>
+<text x="615" y="248" font-size="22" fill="#883707" text-anchor="end" font-weight="600">70 %</text>
+<text x="615" y="271" font-size="18" fill="#883707" text-anchor="end">below target</text>
+<text x="786" y="248" font-size="22" fill="#245a3d" text-anchor="end" font-weight="600">85 %</text>
+<text x="786" y="271" font-size="18" fill="#245a3d" text-anchor="end">meets target</text>
+<line x1="42" y1="282" x2="818" y2="282" stroke="#d5dade" stroke-width="1"/>
+<text x="42" y="339" font-size="18" fill="#46525a" text-anchor="start">on-time maps · maximum</text>
+<text x="42" y="316" font-size="19" fill="#20272e" text-anchor="start">Area falsely marked</text>
+<text x="335" y="316" font-size="19" fill="#20272e" text-anchor="start">≤ 20 %</text>
+<text x="615" y="316" font-size="22" fill="#245a3d" text-anchor="end" font-weight="600">12 %</text>
+<text x="615" y="339" font-size="18" fill="#245a3d" text-anchor="end">meets target</text>
+<text x="786" y="316" font-size="22" fill="#245a3d" text-anchor="end" font-weight="600">18 %</text>
+<text x="786" y="339" font-size="18" fill="#245a3d" text-anchor="end">meets target</text>
+<line x1="42" y1="350" x2="818" y2="350" stroke="#d5dade" stroke-width="1"/>
+<text x="42" y="407" font-size="18" fill="#46525a" text-anchor="start">using archived inputs</text>
+<text x="42" y="384" font-size="19" fill="#20272e" text-anchor="start">Reproduction</text>
+<text x="335" y="384" font-size="19" fill="#20272e" text-anchor="start">by a second team</text>
+<text x="615" y="384" font-size="22" fill="#20272e" text-anchor="end" font-weight="600">open</text>
+<text x="786" y="384" font-size="22" fill="#20272e" text-anchor="end" font-weight="600">open</text>
+<line x1="42" y1="418" x2="818" y2="418" stroke="#d5dade" stroke-width="1"/>
+<text x="42" y="458" font-size="23" fill="#20272e" text-anchor="start" font-weight="600">Follow-up assessment with Concept B</text>
+<text x="42" y="485" font-size="19" fill="#46525a" text-anchor="start">Reproduction and validation with users are still pending.</text>
+</g>
+</svg>

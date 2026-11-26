@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" role="img" aria-labelledby="title desc">
+  <title id="title">Orbit families for observation goals</title>
+  <desc id="desc">Qualitative comparison at the same assumed angular resolution.</desc>
+  <rect width="820" height="430" fill="#fff"/>
+  <defs>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#215872"/>
+    </marker>
+    <marker id="brown-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#883707"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" font-size="23" fill="#202a2e">
+    <text x="40" y="47" font-size="29" font-weight="bold">Orbit families for observation goals</text>
+    <path d="M40 67 H780" stroke="#c6cbd0" stroke-width="2"/>
+    <path d="M40 151 H780 M40 216 H780 M40 281 H780 M40 346 H780 M249 104 V346 M510 104 V346" stroke="#c6cbd0" stroke-width="2"/>
+    <text x="56" y="130" font-size="22" font-weight="bold">Criterion</text>
+    <text x="268" y="130" font-size="22" font-weight="bold">Geostationary</text>
+    <text x="531" y="130" font-size="22" font-weight="bold">Low and near-polar</text>
+    <text x="56" y="193" font-size="21">Coverage</text>
+    <text x="268" y="193" font-size="21">Similar Earth disc</text>
+    <text x="531" y="193" font-size="21">Many latitudes</text>
+    <text x="56" y="258" font-size="21">Revisit</text>
+    <text x="268" y="258" font-size="21">Region stays in view</text>
+    <text x="531" y="258" font-size="21">Suitable pass</text>
+    <text x="56" y="323" font-size="21">Surface detail</text>
+    <text x="268" y="323" font-size="21">Coarser¹</text>
+    <text x="531" y="323" font-size="21">Finer¹</text>
+    <text x="56" y="394" font-size="19">¹ At the same angular resolution and similar viewing geometry.</text>
+  </g>
+</svg>

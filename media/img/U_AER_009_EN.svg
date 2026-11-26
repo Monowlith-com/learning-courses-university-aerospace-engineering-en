@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 478" xml:lang="en" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Same trim point, different moment slope</title>
+<desc id="figure-description">Both curves give zero pitching-moment coefficient at 0.10 radians. A decreases with angle of attack and has a static restoring tendency. B increases with angle of attack.</desc>
+<defs><marker id="ink-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#212c35"/></marker><marker id="blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#215872"/></marker><marker id="rust-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#883707"/></marker><marker id="grid-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#bac3c9"/></marker></defs>
+<rect x="0" y="0" width="820" height="478" fill="#fff" />
+<g font-family="Arial, sans-serif">
+<text x="38" y="48" font-size="28" fill="#212c35" text-anchor="start" font-weight="700">Same trim point, different moment slope</text>
+<line x1="38" y1="68" x2="782" y2="68" stroke="#bac3c9" stroke-width="2" />
+<text x="111" y="115" font-size="23" fill="#212c35" text-anchor="start" font-weight="700">Cₘ</text>
+<line x1="103" y1="344.4" x2="722" y2="344.4" stroke="#bac3c9" stroke-width="1" />
+<text x="91" y="350.4" font-size="18" fill="#212c35" text-anchor="end" font-weight="400">−0.04</text>
+<line x1="103" y1="295.2" x2="722" y2="295.2" stroke="#bac3c9" stroke-width="1" />
+<text x="91" y="301.2" font-size="18" fill="#212c35" text-anchor="end" font-weight="400">−0.02</text>
+<line x1="103" y1="246" x2="722" y2="246" stroke="#212c35" stroke-width="2" />
+<text x="91" y="252" font-size="18" fill="#212c35" text-anchor="end" font-weight="400">0.00</text>
+<line x1="103" y1="196.8" x2="722" y2="196.8" stroke="#bac3c9" stroke-width="1" />
+<text x="91" y="202.8" font-size="18" fill="#212c35" text-anchor="end" font-weight="400">0.02</text>
+<line x1="103" y1="147.6" x2="722" y2="147.6" stroke="#bac3c9" stroke-width="1" />
+<text x="91" y="153.6" font-size="18" fill="#212c35" text-anchor="end" font-weight="400">0.04</text>
+<line x1="103" y1="126" x2="103" y2="369" stroke="#212c35" stroke-width="2" />
+<line x1="103.0" y1="363" x2="103.0" y2="372" stroke="#212c35" stroke-width="2" />
+<text x="103.0" y="401" font-size="18" fill="#212c35" text-anchor="middle" font-weight="400">0.04</text>
+<line x1="306.33333333333337" y1="363" x2="306.33333333333337" y2="372" stroke="#212c35" stroke-width="2" />
+<text x="306.33333333333337" y="401" font-size="18" fill="#212c35" text-anchor="middle" font-weight="400">0.08</text>
+<line x1="408.00000000000006" y1="363" x2="408.00000000000006" y2="372" stroke="#212c35" stroke-width="2" />
+<text x="408.00000000000006" y="401" font-size="18" fill="#212c35" text-anchor="middle" font-weight="400">0.10</text>
+<line x1="509.66666666666663" y1="363" x2="509.66666666666663" y2="372" stroke="#212c35" stroke-width="2" />
+<text x="509.66666666666663" y="401" font-size="18" fill="#212c35" text-anchor="middle" font-weight="400">0.12</text>
+<line x1="713.0" y1="363" x2="713.0" y2="372" stroke="#212c35" stroke-width="2" />
+<text x="713.0" y="401" font-size="18" fill="#212c35" text-anchor="middle" font-weight="400">0.16</text>
+<line x1="103" y1="369" x2="722" y2="369" stroke="#212c35" stroke-width="2" />
+<text x="777" y="419" font-size="20" fill="#212c35" text-anchor="end" font-weight="400">α (rad)</text>
+<line x1="408.00000000000006" y1="127" x2="408.00000000000006" y2="367" stroke="#bac3c9" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="103.0" y1="127.92" x2="713.0" y2="364.08" stroke="#215872" stroke-width="3" />
+<line x1="103.0" y1="364.08" x2="713.0" y2="127.92" stroke="#883707" stroke-width="3" stroke-dasharray="9 6"/>
+<circle cx="408.00000000000006" cy="246" r="6" fill="#212c35" />
+<text x="420" y="182" font-size="18" fill="#212c35" text-anchor="start" font-weight="400">Trim point</text>
+<line x1="50" y1="447" x2="103" y2="447" stroke="#215872" stroke-width="3" />
+<text x="115" y="454" font-size="19" fill="#212c35" text-anchor="start" font-weight="400">A: static restoring tendency</text>
+<line x1="428" y1="447" x2="481" y2="447" stroke="#883707" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="493" y="454" font-size="19" fill="#212c35" text-anchor="start" font-weight="400">B: static reinforcing tendency</text>
+</g>
+</svg>
