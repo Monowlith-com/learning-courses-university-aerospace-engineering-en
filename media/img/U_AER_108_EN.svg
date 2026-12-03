@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img"><title>Civil rotorcraft and alternative platforms: overview</title><rect width="760" height="340" fill="white"/><g font-family="sans-serif" fill="#172a3a">
+<text x="400" y="40" font-size="15" text-anchor="middle">Rotating lifting surfaces</text>
+<text x="620" y="40" font-size="15" text-anchor="middle">Static gas buoyancy</text>
+<text x="20" y="86" font-size="17" text-anchor="start">Powered fixed-wing</text>
+<rect x="380" y="60" width="40" height="40" fill="#cbd5e1" stroke="white"/>
+<text x="400.0" y="88.0" font-size="13" text-anchor="middle">0</text>
+<rect x="600" y="60" width="40" height="40" fill="#cbd5e1" stroke="white"/>
+<text x="620.0" y="88.0" font-size="13" text-anchor="middle">0</text>
+<text x="20" y="144" font-size="17" text-anchor="start">Helicopter</text>
+<rect x="380" y="118" width="40" height="40" fill="#45677e" stroke="white"/>
+<text x="400.0" y="146.0" font-size="13" text-anchor="middle" fill="white">1</text>
+<rect x="600" y="118" width="40" height="40" fill="#cbd5e1" stroke="white"/>
+<text x="620.0" y="146.0" font-size="13" text-anchor="middle">0</text>
+<text x="20" y="202" font-size="17" text-anchor="start">Airship</text>
+<rect x="380" y="176" width="40" height="40" fill="#cbd5e1" stroke="white"/>
+<text x="400.0" y="204.0" font-size="13" text-anchor="middle">0</text>
+<rect x="600" y="176" width="40" height="40" fill="#45677e" stroke="white"/>
+<text x="620.0" y="204.0" font-size="13" text-anchor="middle" fill="white">1</text>
+<text x="20" y="260" font-size="17" text-anchor="start">Glider</text>
+<rect x="380" y="234" width="40" height="40" fill="#cbd5e1" stroke="white"/>
+<text x="400.0" y="262.0" font-size="13" text-anchor="middle">0</text>
+<rect x="600" y="234" width="40" height="40" fill="#cbd5e1" stroke="white"/>
+<text x="620.0" y="262.0" font-size="13" text-anchor="middle">0</text>
+<text x="380" y="317" font-size="16" text-anchor="middle">1 = yes · 0 = no</text>
+</g></svg>

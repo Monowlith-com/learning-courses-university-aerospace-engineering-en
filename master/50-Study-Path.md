@@ -1,10 +1,10 @@
 ---
 document_id: university_aerospace_engineering_en:study-path
 series_id: university_aerospace_engineering_en:_index
-series_part: 36
-document_version: 1.0.5
+series_part: 112
+document_version: 1.1.2
 created: '2026-11-23'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Study path
 author: Stephan Kühn
 document_type: Study path
@@ -70,3 +70,67 @@ To explore spaceflight first, complete M1, M6 and M7 before M2–M5. Complete at
 After M1, check that you can independently explain units and system boundaries. After M3, sketch the forces in cruise and explain the difference between trim and stability. After M4–M5, explain the assumptions that limit an energy or stress balance. After M6–M7, describe the distinction between orbit and attitude. After M8–M9, formulate a testable requirement, evidence and a pass criterion. Complete the elective case study without the worked solution, then compare your results and revisit the relevant foundational lesson if they differ.
 
 [Introduction](10-Introduction.md)
+
+## Further mathematical methods {#S8}
+
+After M1 and M3, study M11 as preparation for further advanced work; run the Euler/Heun code and compare final-value errors. [M11-L1](30-M11-L01.md) · [M11-L2](30-M11-L02.md) · [M11-L3](30-M11-L03.md) · [M11-L4](30-M11-L04.md).
+
+## Extended flow models {#S9}
+
+After M2 and M11, study M12. Check mass balances first, then field models and profile integrals; finally compare measurement uncertainty and similarity parameters. [M12-L1](30-M12-L01.md) · [M12-L2](30-M12-L02.md) · [M12-L3](30-M12-L03.md) · [M12-L4](30-M12-L04.md) · [M12-L5](30-M12-L05.md) · [M12-L6](30-M12-L06.md).
+
+## Extended flight mechanics {#S10}
+
+After M3, M11 and M12, study M13. Check forces and energy, then model residuals and decay modes; conclude with consumption and phase balances. [M13-L1](30-M13-L01.md) · [M13-L2](30-M13-L02.md) · [M13-L3](30-M13-L03.md) · [M13-L4](30-M13-L04.md) · [M13-L5](30-M13-L05.md) · [M13-L6](30-M13-L06.md).
+
+## Extended propulsion and structures {#S11}
+
+After M4 and M5, study M14. Distinguish energy pathways and efficiency chains first; then examine deformation, static indeterminacy, stability and directional properties of specimens. [M14-L1](30-M14-L01.md) · [M14-L2](30-M14-L02.md) · [M14-L3](30-M14-L03.md) · [M14-L4](30-M14-L04.md) · [M14-L5](30-M14-L05.md) · [M14-L6](30-M14-L06.md).
+
+## Civil systems design {#S12}
+
+After M8–M10, study M15. Compare concepts against requirements, repeat affected verification after changes, check resource budgets and measurement data, then examine usage profiles and interface evidence. [M15-L1](30-M15-L01.md) · [M15-L2](30-M15-L02.md) · [M15-L3](30-M15-L03.md) · [M15-L4](30-M15-L04.md) · [M15-L5](30-M15-L05.md).
+
+## Numerical modelling and validation {#S13}
+
+After M1 and M8–M9, study M16. Check discrete equations, observability, experimental designs and uncertainties. [M16-L1](30-M16-L01.md) · [M16-L2](30-M16-L02.md) · [M16-L3](30-M16-L03.md) · [M16-L4](30-M16-L04.md) · [M16-L5](30-M16-L05.md).
+
+## Advanced flow modelling {#S14}
+
+After M2, M12 and M16, study M17. Check conservation, model hierarchies, convergence and error budgets. [M17-L1](30-M17-L01.md) · [M17-L2](30-M17-L02.md) · [M17-L3](30-M17-L03.md) · [M17-L4](30-M17-L04.md) · [M17-L5](30-M17-L05.md).
+
+## Structural dynamics and aeroelasticity {#S15}
+
+After M5, M14 and M16, study M18. Compare modes, energy balances, static and dynamic aeroelasticity, fracture and fatigue data, and FEM boundary conditions. [M18-L1](30-M18-L01.md) · [M18-L2](30-M18-L02.md) · [M18-L3](30-M18-L03.md) · [M18-L4](30-M18-L04.md) · [M18-L5](30-M18-L05.md).
+
+## Control models and system integration {#S16}
+
+After M8, M9 and M16, study M19. Distinguish static interactions, estimates, sensitivity and system evidence. [M19-L1](30-M19-L01.md) · [M19-L2](30-M19-L02.md) · [M19-L3](30-M19-L03.md) · [M19-L4](30-M19-L04.md) · [M19-L5](30-M19-L05.md).
+
+## Sustainable civil aviation {#S17}
+
+After M4, M9 and M14, study M20. Compare accounting boundaries, intensities, levels, sound propagation and life-cycle assumptions. [M20-L1](30-M20-L01.md) · [M20-L2](30-M20-L02.md) · [M20-L3](30-M20-L03.md) · [M20-L4](30-M20-L04.md) · [M20-L5](30-M20-L05.md).
+
+## Civil space systems {#S18}
+
+After M6, M7 and M10, study M21. Compare scientific objectives, data products and evidence. [M21-L1](30-M21-L01.md) · [M21-L2](30-M21-L02.md) · [M21-L3](30-M21-L03.md) · [M21-L4](30-M21-L04.md) · [M21-L5](30-M21-L05.md).
+
+## Research and design project {#S19}
+
+After M16 and M19, study M22. Document a reproducible research project. [M22-L1](30-M22-L01.md) · [M22-L2](30-M22-L02.md) · [M22-L3](30-M22-L03.md) · [M22-L4](30-M22-L04.md) · [M22-L5](30-M22-L05.md).
+
+## Thermal and mathematical foundations {#S20}
+
+After M7 and M11, study M23 as a thermal and mathematical bridge. [M23-L1](30-M23-L01.md) · [M23-L2](30-M23-L02.md) · [M23-L3](30-M23-L03.md). For advanced species balances: [U_MEE · M13-L3 – Process engineering and mass transfer](index.html?course=university_mechanical-engineering&module=M13&lesson=L3&syslang=en&doclang=en&theme=light) (optional).
+
+## Design, manufacturing and materials testing {#S21}
+
+After M5, M14 and M18, study M24 as a supplement on materials, process selection and evidence; check the parametric CAD exercise. [M24-L1](30-M24-L01.md) · [M24-L2](30-M24-L02.md) · [M24-L3](30-M24-L03.md).
+
+## Electrical and digital bridges {#S22}
+
+After M8, M15 and M16, study M25 as a bridge to electrical engineering and digital measurement analysis. [M25-L1](30-M25-L01.md) · [M25-L2](30-M25-L02.md) · [M25-L3](30-M25-L03.md).
+
+## Civil elective studies {#S23}
+
+After M9, M19, M20 and M25, these five lessons offer civil elective study; they do not confer professional qualifications. In M26-L5 also examine stratification and moisture. [M26-L1](30-M26-L01.md) · [M26-L2](30-M26-L02.md) · [M26-L3](30-M26-L03.md) · [M26-L4](30-M26-L04.md) · [M26-L5](30-M26-L05.md).
